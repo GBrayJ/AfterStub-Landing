@@ -813,6 +813,128 @@
   margin-inline: auto;
 }
 
+/* ==========================================================================
+   Pre-Launch Subscription Form (Listmonk)
+   ========================================================================== */
+
+.subscribe-card {
+  position: relative;
+  max-width: 30rem;
+  margin: 2.5rem auto 0;
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-strong);
+  background-color: var(--surface-raised);
+  text-align: left;
+  overflow: hidden;
+}
+
+.subscribe-card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 1px;
+  background: var(--rim-highlight);
+  pointer-events: none;
+}
+
+.listmonk-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.subscribe-card__title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.subscribe-field {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.subscribe-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.subscribe-input {
+  width: 100%;
+  min-block-size: 44px;
+  padding: 0.65rem 0.9rem;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--surface-elevated);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  transition: border-color 160ms ease;
+}
+
+.subscribe-input::placeholder {
+  color: var(--text-muted);
+}
+
+.subscribe-input:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-color: var(--accent);
+}
+
+.subscribe-check {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--surface-elevated);
+}
+
+.subscribe-check input[type='checkbox'] {
+  width: 1.05rem;
+  height: 1.05rem;
+  margin: 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.subscribe-check label {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.subscribe-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-block-size: 44px;
+  margin-top: 0.25rem;
+  padding: 0.7rem 1.25rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(166, 155, 255, 0.42);
+  background-color: var(--accent);
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.subscribe-btn:hover {
+  background-color: #6c5ce7;
+  border-color: var(--accent-pill);
+}
+
 .site-footer {
   border-top: 1px solid var(--border-subtle);
   padding-block: 2rem 2.5rem;
