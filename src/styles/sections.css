@@ -205,6 +205,33 @@
   background-color: var(--surface-elevated);
 }
 
+.hero-cta {
+  margin-top: 1.25rem;
+}
+
+.hero-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-block-size: 44px;
+  padding: 0.7rem 1.35rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(166, 155, 255, 0.42);
+  background-color: var(--accent);
+  color: #ffffff;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.hero-cta-btn:hover {
+  background-color: #6c5ce7;
+  border-color: var(--accent-pill);
+}
+
 /* ==========================================================================
    Hero Section & Central EventStubCard
    ========================================================================== */

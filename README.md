@@ -37,6 +37,14 @@ docker run -d --restart unless-stopped \
   ghcr.io/gbrayj/afterstub-welcome-bot:latest
 ```
 
+## Docker Compose (Landing + Welcome Bot)
+
+```sh
+cp .env.example .env
+# Add your LISTMONK_API_TOKEN to .env
+docker compose up -d
+```
+
 ## Routes
 
 | Route | Behavior |

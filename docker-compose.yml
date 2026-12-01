@@ -1,0 +1,27 @@
+services:
+  afterstub-landing:
+    image: ghcr.io/gbrayj/afterstub-landing:latest
+    container_name: afterstub-landing
+    restart: unless-stopped
+    ports:
+      - '8080:8080'
+    healthcheck:
+      test: ['CMD-SHELL', 'wget -qO- http://127.0.0.1:8080/healthz || exit 1']
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+
+  afterstub-welcome-bot:
+    image: ghcr.io/gbrayj/afterstub-welcome-bot:latest
+    container_name: afterstub-welcome-bot
+    restart: unless-stopped
+    environment:
+      LISTMONK_URL: ${LISTMONK_URL:-https://mail.afterstub.com}
+      LISTMONK_API_USER: ${LISTMONK_API_USER:-welcomeBot}
+      LISTMONK_API_TOKEN: ${LISTMONK_API_TOKEN:?Set LISTMONK_API_TOKEN in .env}
+      LISTMONK_LIST_ID: ${LISTMONK_LIST_ID:-3}
+      LISTMONK_TEMPLATE_ID: ${LISTMONK_TEMPLATE_ID:-6}
+      LISTMONK_UNSUB_CAMPAIGN_UUID: ${LISTMONK_UNSUB_CAMPAIGN_UUID:-cf64e70a-8b0e-4175-8097-9c03741d5d8b}
+      POLL_INTERVAL_SECONDS: ${POLL_INTERVAL_SECONDS:-300}
+      START_AFTER: ${START_AFTER:-}
