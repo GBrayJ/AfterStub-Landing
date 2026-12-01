@@ -428,46 +428,57 @@
 
           <div class="subscribe-card">
             <form method="post" action="https://mail.afterstub.com/subscription/form" class="listmonk-form">
-              <h3 class="subscribe-card__title">Subscribe</h3>
-              <input type="hidden" name="nonce" value="" />
+              <div class="subscribe-card__upper">
+                <p class="eyebrow">Pre-launch updates</p>
+                <h3 class="subscribe-card__title">Get notified when Afterstub launches.</h3>
+                <input type="hidden" name="nonce" value="" />
 
-              <div class="subscribe-field">
-                <label for="subscribe-email" class="subscribe-label">E-mail</label>
-                <input
-                  id="subscribe-email"
-                  class="subscribe-input"
-                  type="email"
-                  name="email"
-                  required
-                  autocomplete="email"
-                  placeholder="you@example.com"
-                />
+                <div class="subscribe-fields-row">
+                  <div class="subscribe-field">
+                    <label for="subscribe-email" class="subscribe-label">E-mail</label>
+                    <input
+                      id="subscribe-email"
+                      class="subscribe-input"
+                      type="email"
+                      name="email"
+                      required
+                      autocomplete="email"
+                      placeholder="you@example.com"
+                    />
+                  </div>
+
+                  <div class="subscribe-field">
+                    <label for="subscribe-name" class="subscribe-label">Name (optional)</label>
+                    <input
+                      id="subscribe-name"
+                      class="subscribe-input"
+                      type="text"
+                      name="name"
+                      autocomplete="name"
+                      placeholder="Name (optional)"
+                    />
+                  </div>
+                </div>
+
+                <div class="subscribe-check">
+                  <input
+                    id="6ae87"
+                    type="checkbox"
+                    name="l"
+                    checked
+                    value="6ae8733d-8eb1-4850-8672-8b7848ab71b3"
+                  />
+                  <label for="6ae87">Pre Launch Signup List</label>
+                </div>
               </div>
 
-              <div class="subscribe-field">
-                <label for="subscribe-name" class="subscribe-label">Name (optional)</label>
-                <input
-                  id="subscribe-name"
-                  class="subscribe-input"
-                  type="text"
-                  name="name"
-                  autocomplete="name"
-                  placeholder="Name (optional)"
-                />
+              <div class="stub-perforation" aria-hidden="true">
+                <div class="stub-perforation__line"></div>
               </div>
 
-              <div class="subscribe-check">
-                <input
-                  id="6ae87"
-                  type="checkbox"
-                  name="l"
-                  checked
-                  value="6ae8733d-8eb1-4850-8672-8b7848ab71b3"
-                />
-                <label for="6ae87">Pre Launch Signup List</label>
+              <div class="subscribe-card__lower">
+                <button type="submit" class="subscribe-btn">Subscribe</button>
               </div>
-
-              <button type="submit" class="subscribe-btn">Subscribe</button>
             </form>
           </div>
         </div>

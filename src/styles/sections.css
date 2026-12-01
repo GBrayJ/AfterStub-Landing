@@ -819,9 +819,9 @@
 
 .subscribe-card {
   position: relative;
-  max-width: 30rem;
+  max-width: 34rem;
   margin: 2.5rem auto 0;
-  padding: 1.5rem;
+  padding: 0;
   border-radius: var(--radius-lg);
   border: 1px solid var(--border-strong);
   background-color: var(--surface-raised);
@@ -839,15 +839,37 @@
 }
 
 .listmonk-form {
+  display: block;
+}
+
+.subscribe-card__upper {
   display: grid;
   gap: 1rem;
+  padding: 1.5rem 1.5rem 1.15rem;
+}
+
+.subscribe-card__lower {
+  padding: 0.9rem 1.5rem 1.4rem;
 }
 
 .subscribe-card__title {
-  font-size: 1.15rem;
+  margin-top: -0.35rem;
+  font-size: 1.2rem;
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--text-primary);
+}
+
+.subscribe-fields-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.875rem;
+}
+
+@media (max-width: 540px) {
+  .subscribe-fields-row {
+    grid-template-columns: 1fr;
+  }
 }
 
 .subscribe-field {
