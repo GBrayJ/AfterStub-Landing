@@ -20,6 +20,23 @@ docker pull ghcr.io/gbrayj/afterstub-landing:latest
 docker run --rm -p 8080:8080 ghcr.io/gbrayj/afterstub-landing:latest
 ```
 
+## Listmonk Welcome-Email Sidecar (`welcome-bot`)
+
+A lightweight Node 22 sidecar (`welcome-bot/`) polls Listmonk every 5 minutes and sends the transactional welcome template to new subscribers on `Pre Launch Signup List`:
+
+```sh
+docker pull ghcr.io/gbrayj/afterstub-welcome-bot:latest
+docker run -d --restart unless-stopped \
+  --name afterstub-welcome-bot \
+  -e LISTMONK_URL=https://mail.afterstub.com \
+  -e LISTMONK_API_USER=welcomeBot \
+  -e LISTMONK_API_TOKEN=<your-api-token> \
+  -e LISTMONK_LIST_ID=3 \
+  -e LISTMONK_TEMPLATE_ID=6 \
+  -e LISTMONK_UNSUB_CAMPAIGN_UUID=cf64e70a-8b0e-4175-8097-9c03741d5d8b \
+  ghcr.io/gbrayj/afterstub-welcome-bot:latest
+```
+
 ## Routes
 
 | Route | Behavior |
