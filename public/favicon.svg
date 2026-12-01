@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#090A0F"/>
+  <path
+    d="M16 14C16 11.7909 17.7909 10 20 10H44C46.2091 10 48 11.7909 48 14V38C45.7909 38 44 39.7909 44 42C44 44.2091 45.7909 46 48 46V50C48 52.2091 46.2091 54 44 54H20C17.7909 54 16 52.2091 16 50V46C18.2091 46 20 44.2091 20 42C20 39.7909 18.2091 38 16 38V14Z"
+    fill="#12141C"
+    stroke="#F5F7FA"
+    stroke-opacity="0.16"
+    stroke-width="1.5"
+  />
+  <path d="M21 10.75H43" stroke="#F5F7FA" stroke-opacity="0.32" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="20" y="15" width="24" height="21" rx="3" fill="#1A1D28"/>
+  <path d="M20 33C24 27 29 22 32 19C35 22 40 27 44 33V36H20V33Z" fill="#7C6CF6" fill-opacity="0.38"/>
+  <circle cx="32" cy="21" r="2.2" fill="#A69BFF"/>
+  <line x1="22" y1="42" x2="42" y2="42" stroke="#7C6CF6" stroke-width="1.5" stroke-dasharray="2.5 2.5" stroke-linecap="round"/>
+  <rect x="22" y="47" width="12" height="2.2" rx="1.1" fill="#F5F7FA" fill-opacity="0.72"/>
+  <rect x="37" y="47" width="5" height="2.2" rx="1.1" fill="#9BA3B4" fill-opacity="0.65"/>
+</svg>
