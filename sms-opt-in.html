@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SMS Opt-In Flow — Afterstub</title>
+    <meta
+      name="description"
+      content="Public walkthrough of Afterstub's mobile SMS opt-in flow for transactional one-time passcodes and optional marketing updates."
+    />
+    <meta name="theme-color" content="#7C6CF6" />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+  </head>
+  <body id="top">
+    <a href="#main-content" class="skip-link visually-hidden">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="wordmark">Afterstub</a>
+        <nav aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="/" class="nav-link">Home</a></li>
+            <li><a href="/privacy" class="nav-link">Privacy</a></li>
+            <li><a href="/terms" class="nav-link">Terms</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="legal-main" tabindex="-1">
+      <div class="legal-container legal-container--wide">
+        <header class="legal-header">
+          <p class="eyebrow">A2P 10DLC Compliance · Afterstub</p>
+          <h1 class="legal-title">Mobile SMS Opt-In Flow</h1>
+          <p class="legal-lead">
+            Afterstub collects explicit SMS consent inside the iOS and Android mobile apps. Transactional verification codes and optional marketing updates are strictly separated.
+          </p>
+          <div class="legal-meta">
+            <span>Brand: Afterstub</span>
+            <span>Support: support@afterstub.com</span>
+            <span><a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms &amp; Conditions</a></span>
+          </div>
+        </header>
+
+        <div class="optin-steps">
+          <!-- Step 1: Transactional Verification -->
+          <section class="optin-step" aria-labelledby="step-1-heading">
+            <div class="optin-step__copy">
+              <p class="eyebrow">Step 01 · Transactional Verification</p>
+              <h2 id="step-1-heading" class="optin-step__title">Phone number entry &amp; “Send Code”</h2>
+              <p>
+                During sign-up or in account settings, a user enters their mobile phone number and taps <strong>Send Code</strong> to receive a one-time passcode (OTP) for account verification.
+              </p>
+              <div class="optin-disclosure">
+                <span class="optin-disclosure__label">Displayed Transactional Disclosure</span>
+                By tapping “Send Code”, you agree to receive a one-time SMS verification code from Afterstub. Message and data rates may apply. Reply STOP to opt out, HELP for help. See our <a href="/privacy">Privacy Policy</a> and <a href="/terms">Terms &amp; Conditions</a>.
+              </div>
+            </div>
+
+            <div class="phone-mockup" role="img" aria-label="Mobile screen mockup showing phone number entry, Send Code button, and transactional SMS disclosure with Privacy and Terms links">
+              <div class="phone-screen">
+                <div class="phone-statusbar">
+                  <span>9:41</span>
+                  <span>5G</span>
+                </div>
+                <div class="phone-nav">
+                  <span class="phone-nav__title">Afterstub</span>
+                  <span class="phone-nav__badge">Sign Up</span>
+                </div>
+                <div>
+                  <p class="phone-heading">Verify your phone</p>
+                  <p class="phone-sub">Enter your mobile number to get a one-time sign-in code.</p>
+                </div>
+                <div class="phone-field">
+                  <span class="phone-label">Mobile Number</span>
+                  <div class="phone-input">
+                    <span class="phone-input__cc">+1</span>
+                    <span>(555) 014-8290</span>
+                  </div>
+                </div>
+                <div class="phone-btn">Send Code</div>
+                <p class="phone-fineprint">
+                  By tapping “Send Code”, you agree to receive a one-time SMS verification code from Afterstub. Message and data rates may apply. Reply STOP to opt out, HELP for help. <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms</a>
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Step 2: Optional Marketing SMS -->
+          <section class="optin-step optin-step--stacked" aria-labelledby="step-2-heading">
+            <div class="optin-step__copy">
+              <p class="eyebrow">Step 02 · Optional Marketing SMS (Unchecked by Default)</p>
+              <h2 id="step-2-heading" class="optin-step__title">Separate, unchecked opt-in during sign-up &amp; in Settings</h2>
+              <p>
+                Marketing SMS is never pre-selected and is never required to create or use an Afterstub account. Users may optionally check the box during phone sign-up or enable it later in <strong>Settings → SMS Preferences</strong>.
+              </p>
+              <div class="optin-disclosure">
+                <span class="optin-disclosure__label">Displayed TCPA Disclosure</span>
+                Consent is not a condition of use. Msg frequency varies, up to 4 msgs/mo. Message and data rates may apply. Reply STOP to opt out, HELP for help.
+              </div>
+            </div>
+
+            <div class="optin-mockups-pair">
+              <div class="phone-mockup" role="img" aria-label="Mobile phone sign-up screen showing an unchecked-by-default Marketing SMS checkbox and TCPA disclosure">
+                <div class="phone-screen">
+                  <div class="phone-statusbar">
+                    <span>9:41</span>
+                    <span>5G</span>
+                  </div>
+                  <div class="phone-nav">
+                    <span class="phone-nav__title">Afterstub</span>
+                    <span class="phone-nav__badge">Phone Sign-Up</span>
+                  </div>
+                  <div>
+                    <p class="phone-heading">Almost there</p>
+                    <p class="phone-sub">Choose whether you’d like optional SMS updates.</p>
+                  </div>
+                  <div class="phone-check-row">
+                    <span class="phone-checkbox" aria-hidden="true"></span>
+                    <span class="phone-check-label">
+                      Send me product updates &amp; event tips via SMS
+                      <span class="phone-check-tag">(Optional)</span>
+                    </span>
+                  </div>
+                  <p class="phone-fineprint">
+                    Consent is not a condition of use. Msg frequency varies, up to 4 msgs/mo. Message and data rates may apply. Reply STOP to opt out, HELP for help. <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a>
+                  </p>
+                  <div class="phone-btn">Continue</div>
+                </div>
+              </div>
+
+              <div class="phone-mockup" role="img" aria-label="Mobile Settings SMS Preferences screen showing Marketing SMS toggled off by default with TCPA disclosure">
+                <div class="phone-screen">
+                  <div class="phone-statusbar">
+                    <span>9:41</span>
+                    <span>5G</span>
+                  </div>
+                  <div class="phone-nav">
+                    <span class="phone-nav__title">SMS Preferences</span>
+                    <span class="phone-nav__badge">Settings</span>
+                  </div>
+                  <div class="phone-setting-row">
+                    <div>
+                      <p class="phone-setting-title">Verification Codes</p>
+                      <p class="phone-setting-sub">One-time passcodes when signing in</p>
+                    </div>
+                    <span class="phone-toggle phone-toggle--on" aria-hidden="true">
+                      <span class="phone-toggle__knob"></span>
+                    </span>
+                  </div>
+                  <div class="phone-setting-row">
+                    <div>
+                      <p class="phone-setting-title">Marketing SMS</p>
+                      <p class="phone-setting-sub">Product updates &amp; launch news</p>
+                    </div>
+                    <span class="phone-toggle" aria-hidden="true">
+                      <span class="phone-toggle__knob"></span>
+                    </span>
+                  </div>
+                  <p class="phone-fineprint">
+                    Consent is not a condition of use. Msg frequency varies, up to 4 msgs/mo. Message and data rates may apply. Reply STOP to opt out, HELP for help. <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms &amp; Conditions</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span class="footer-wordmark">Afterstub</span>
+        <a href="mailto:support@afterstub.com" class="footer-contact-btn">Contact us</a>
+        <div class="footer-meta">
+          <nav class="footer-links" aria-label="Legal">
+            <a href="/privacy" class="footer-link">Privacy</a>
+            <span class="footer-sep" aria-hidden="true">·</span>
+            <a href="/terms" class="footer-link">Terms</a>
+            <span class="footer-sep" aria-hidden="true">·</span>
+            <a href="/sms-opt-in" class="footer-link">SMS Opt-In</a>
+          </nav>
+          <span class="footer-note">iPhone &amp; Android · Coming soon</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

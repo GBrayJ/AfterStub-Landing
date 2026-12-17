@@ -10,6 +10,7 @@ import '@fontsource/jetbrains-mono/600.css';
 import './styles/tokens.css';
 import './styles/base.css';
 import './styles/sections.css';
+import './styles/legal.css';
 
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const path = window.location.pathname;

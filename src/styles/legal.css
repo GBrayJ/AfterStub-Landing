@@ -1,0 +1,488 @@
+/* ==========================================================================
+   Legal & Compliance Pages (Privacy, Terms, SMS Opt-In Walkthrough)
+   ========================================================================== */
+
+.footer-meta {
+  justify-self: end;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem 1.25rem;
+}
+
+.footer-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer-link {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 160ms ease;
+}
+
+.footer-link:hover {
+  color: var(--text-primary);
+}
+
+.footer-sep {
+  color: var(--text-muted);
+  opacity: 0.55;
+  font-size: 0.75rem;
+}
+
+@media (max-width: 640px) {
+  .footer-meta {
+    justify-self: center;
+    justify-content: center;
+  }
+}
+
+/* ==========================================================================
+   Editorial Document Layout
+   ========================================================================== */
+
+.legal-main {
+  padding-block: clamp(3rem, 6vw, 5rem) clamp(4.5rem, 8vw, 6.5rem);
+}
+
+.legal-container {
+  width: min(100% - (var(--gutter) * 2), 48rem);
+  margin-inline: auto;
+}
+
+.legal-container--wide {
+  width: min(100% - (var(--gutter) * 2), 62rem);
+}
+
+.legal-header {
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.legal-title {
+  margin-top: 0.65rem;
+  font-size: clamp(2rem, 1.45rem + 2.4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+}
+
+.legal-lead {
+  margin-top: 1rem;
+  max-width: 60ch;
+  font-size: 1.0625rem;
+  line-height: 1.62;
+  color: var(--text-secondary);
+}
+
+.legal-meta {
+  margin-top: 1.15rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.legal-doc {
+  margin-top: 2.5rem;
+  display: grid;
+  gap: 2.25rem;
+}
+
+.legal-section {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.legal-section h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.legal-section h3 {
+  margin-top: 0.35rem;
+  font-size: 1.025rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.legal-section p {
+  color: var(--text-secondary);
+  line-height: 1.68;
+}
+
+.legal-section strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.legal-section a:not(.legal-btn) {
+  color: var(--accent-pill);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.legal-section a:not(.legal-btn):hover {
+  color: var(--text-primary);
+}
+
+.legal-list {
+  display: grid;
+  gap: 0.6rem;
+  padding-left: 1.25rem;
+  list-style: disc;
+  color: var(--text-secondary);
+}
+
+.legal-list li {
+  line-height: 1.62;
+}
+
+.legal-list li::marker {
+  color: var(--accent-pill);
+}
+
+.legal-callout {
+  position: relative;
+  padding: 1.15rem 1.35rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--accent-pill-border);
+  background-color: var(--surface-raised);
+  color: var(--text-primary);
+  font-size: 0.9625rem;
+  line-height: 1.62;
+  overflow: hidden;
+}
+
+.legal-callout::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 1px;
+  background: var(--rim-highlight);
+  pointer-events: none;
+}
+
+.legal-callout--subtle {
+  border-color: var(--border-strong);
+  color: var(--text-secondary);
+}
+
+/* ==========================================================================
+   SMS Opt-In Walkthrough & Mobile UI Mockups
+   ========================================================================== */
+
+.optin-steps {
+  margin-top: 2.75rem;
+  display: grid;
+  gap: 3.5rem;
+}
+
+.optin-step {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 21rem);
+  align-items: start;
+  gap: 2.25rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.optin-step--stacked {
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+}
+
+@media (max-width: 820px) {
+  .optin-step {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+}
+
+.optin-step__copy {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.optin-step__title {
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.022em;
+  color: var(--text-primary);
+}
+
+.optin-step__copy p {
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.optin-step__copy strong {
+  color: var(--text-primary);
+}
+
+.optin-disclosure {
+  padding: 0.95rem 1.1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background-color: var(--surface-raised);
+  font-size: 0.875rem;
+  line-height: 1.58;
+  color: var(--text-secondary);
+}
+
+.optin-disclosure__label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-pill);
+}
+
+.optin-mockups-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 21rem));
+  gap: 1.5rem;
+  justify-content: start;
+}
+
+@media (max-width: 740px) {
+  .optin-mockups-pair {
+    grid-template-columns: minmax(0, 21rem);
+  }
+}
+
+/* Crisp Mobile Frame */
+.phone-mockup {
+  position: relative;
+  width: 100%;
+  max-width: 21rem;
+  border-radius: 26px;
+  border: 1px solid var(--border-strong);
+  background-color: var(--surface-raised);
+  padding: 0.85rem;
+  overflow: hidden;
+}
+
+.phone-mockup::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 1px;
+  background: var(--rim-highlight);
+  pointer-events: none;
+}
+
+.phone-screen {
+  border-radius: 18px;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--surface-base);
+  padding: 1rem 1rem 1.15rem;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.phone-statusbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--text-muted);
+}
+
+.phone-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.phone-nav__title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+}
+
+.phone-nav__badge {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--accent-pill-border);
+  background-color: var(--accent-pill-bg);
+  color: var(--accent-pill);
+}
+
+.phone-heading {
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.phone-sub {
+  margin-top: 0.2rem;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+.phone-field {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.phone-label {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.phone-input {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background-color: var(--surface-elevated);
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  color: var(--text-primary);
+}
+
+.phone-input__cc {
+  color: var(--text-secondary);
+  padding-right: 0.5rem;
+  border-right: 1px solid var(--border-subtle);
+}
+
+.phone-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--accent);
+  color: #ffffff;
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.phone-check-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.7rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--surface-raised);
+}
+
+.phone-checkbox {
+  flex-shrink: 0;
+  margin-top: 0.12rem;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 4px;
+  border: 1.5px solid var(--border-strong);
+  background-color: var(--surface-base);
+}
+
+.phone-check-label {
+  font-size: 0.78rem;
+  line-height: 1.42;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.phone-check-tag {
+  display: inline-block;
+  margin-left: 0.3rem;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: var(--text-muted);
+}
+
+.phone-fineprint {
+  font-size: 0.7rem;
+  line-height: 1.48;
+  color: var(--text-muted);
+}
+
+.phone-fineprint a {
+  color: var(--accent-pill);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.phone-setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.7rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--surface-raised);
+}
+
+.phone-setting-title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.phone-setting-sub {
+  margin-top: 0.15rem;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.phone-toggle {
+  flex-shrink: 0;
+  width: 2.25rem;
+  height: 1.25rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background-color: var(--surface-elevated);
+  padding: 2px;
+  display: flex;
+  align-items: center;
+}
+
+.phone-toggle__knob {
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 50%;
+  background-color: var(--text-muted);
+}
+
+.phone-toggle--on {
+  border-color: var(--accent-pill-border);
+  background-color: var(--accent);
+  justify-content: flex-end;
+}
+
+.phone-toggle--on .phone-toggle__knob {
+  background-color: #ffffff;
+}
