@@ -11,6 +11,9 @@ import './styles/tokens.css';
 import './styles/base.css';
 import './styles/sections.css';
 import './styles/legal.css';
+import { initSmsOptInDemo } from './sms-opt-in.js';
+
+initSmsOptInDemo();
 
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const path = window.location.pathname;

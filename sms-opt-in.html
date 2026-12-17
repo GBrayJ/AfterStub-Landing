@@ -45,14 +45,14 @@
           </div>
         </header>
 
-        <div class="optin-steps">
+        <div class="optin-steps" data-sms-demo>
           <!-- Step 1: Transactional Verification -->
           <section class="optin-step" aria-labelledby="step-1-heading">
             <div class="optin-step__copy">
               <p class="eyebrow">Step 01 · Transactional Verification</p>
               <h2 id="step-1-heading" class="optin-step__title">Phone number entry &amp; “Send Code”</h2>
               <p>
-                During sign-up or in account settings, a user enters their mobile phone number and taps <strong>Send Code</strong> to receive a one-time passcode (OTP) for account verification.
+                During sign-up or in account settings, a user enters their mobile phone number and taps <strong>Send Code</strong> to receive a one-time passcode (OTP) for account verification. Try the interactive flow on the right.
               </p>
               <div class="optin-disclosure">
                 <span class="optin-disclosure__label">Displayed Transactional Disclosure</span>
@@ -60,7 +60,7 @@
               </div>
             </div>
 
-            <div class="phone-mockup" role="img" aria-label="Mobile screen mockup showing phone number entry, Send Code button, and transactional SMS disclosure with Privacy and Terms links">
+            <div class="phone-mockup" aria-label="Interactive mobile phone verification preview">
               <div class="phone-screen">
                 <div class="phone-statusbar">
                   <span>9:41</span>
@@ -70,18 +70,79 @@
                   <span class="phone-nav__title">Afterstub</span>
                   <span class="phone-nav__badge">Sign Up</span>
                 </div>
-                <div>
-                  <p class="phone-heading">Verify your phone</p>
-                  <p class="phone-sub">Enter your mobile number to get a one-time sign-in code.</p>
+
+                <div data-step1-entry>
+                  <form class="phone-form" data-step1-form novalidate>
+                    <div>
+                      <p class="phone-heading">Verify your phone</p>
+                      <p class="phone-sub">Enter your mobile number to get a one-time sign-in code.</p>
+                    </div>
+                    <label class="phone-field">
+                      <span class="phone-label">Mobile Number</span>
+                      <div class="phone-input">
+                        <span class="phone-input__cc">+1</span>
+                        <input
+                          class="phone-input-field"
+                          type="tel"
+                          inputmode="numeric"
+                          autocomplete="tel-national"
+                          placeholder="(555) 014-8290"
+                          value="(555) 014-8290"
+                          data-phone-input
+                        />
+                      </div>
+                    </label>
+                    <p class="phone-error" data-step1-error aria-live="polite"></p>
+                    <button type="submit" class="phone-btn">Send Code</button>
+                  </form>
                 </div>
-                <div class="phone-field">
-                  <span class="phone-label">Mobile Number</span>
-                  <div class="phone-input">
-                    <span class="phone-input__cc">+1</span>
-                    <span>(555) 014-8290</span>
+
+                <div data-step1-verify hidden>
+                  <form class="phone-form" data-verify-form novalidate>
+                    <div class="phone-sms-banner" role="status">
+                      <div class="phone-sms-banner__meta">
+                        <span>SMS Preview</span>
+                        <span>Now</span>
+                      </div>
+                      <p class="phone-sms-banner__body">
+                        Afterstub: Your verification code is <strong>482910</strong>. It expires in 10 minutes. Reply STOP to opt out.
+                      </p>
+                      <button type="button" class="phone-link-btn" data-autofill-code>Fill 482910</button>
+                    </div>
+                    <div>
+                      <p class="phone-heading">Enter 6-digit code</p>
+                      <p class="phone-sub">Sent to <span data-sent-to>+1 (555) 014-8290</span></p>
+                    </div>
+                    <label class="phone-field">
+                      <span class="phone-label">Verification Code</span>
+                      <div class="phone-input">
+                        <input
+                          class="phone-input-field"
+                          type="text"
+                          inputmode="numeric"
+                          maxlength="6"
+                          placeholder="482910"
+                          data-code-input
+                        />
+                      </div>
+                    </label>
+                    <p class="phone-error" data-verify-error aria-live="polite"></p>
+                    <button type="submit" class="phone-btn">Verify</button>
+                    <button type="button" class="phone-btn phone-btn--ghost" data-reset-step1>Edit number</button>
+                  </form>
+                </div>
+
+                <div data-step1-done hidden>
+                  <div class="phone-form">
+                    <div>
+                      <p class="phone-heading">Phone verified</p>
+                      <p class="phone-sub">Signed in with your one-time verification code.</p>
+                    </div>
+                    <p class="phone-status" role="status">Verified · Transactional OTP complete</p>
+                    <button type="button" class="phone-btn phone-btn--ghost" data-reset-step1>Try again</button>
                   </div>
                 </div>
-                <div class="phone-btn">Send Code</div>
+
                 <p class="phone-fineprint">
                   By tapping “Send Code”, you agree to receive a one-time SMS verification code from Afterstub. Message and data rates may apply. Reply STOP to opt out, HELP for help. <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms</a>
                 </p>
@@ -104,7 +165,7 @@
             </div>
 
             <div class="optin-mockups-pair">
-              <div class="phone-mockup" role="img" aria-label="Mobile phone sign-up screen showing an unchecked-by-default Marketing SMS checkbox and TCPA disclosure">
+              <div class="phone-mockup" aria-label="Interactive phone sign-up screen showing an unchecked-by-default Marketing SMS checkbox and TCPA disclosure">
                 <div class="phone-screen">
                   <div class="phone-statusbar">
                     <span>9:41</span>
@@ -118,21 +179,22 @@
                     <p class="phone-heading">Almost there</p>
                     <p class="phone-sub">Choose whether you’d like optional SMS updates.</p>
                   </div>
-                  <div class="phone-check-row">
-                    <span class="phone-checkbox" aria-hidden="true"></span>
+                  <label class="phone-check-row phone-check-row--interactive">
+                    <input type="checkbox" class="phone-checkbox-input" data-marketing-checkbox />
                     <span class="phone-check-label">
                       Send me product updates &amp; event tips via SMS
                       <span class="phone-check-tag">(Optional)</span>
                     </span>
-                  </div>
+                  </label>
                   <p class="phone-fineprint">
                     Consent is not a condition of use. Msg frequency varies, up to 4 msgs/mo. Message and data rates may apply. Reply STOP to opt out, HELP for help. <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a>
                   </p>
-                  <div class="phone-btn">Continue</div>
+                  <button type="button" class="phone-btn" data-signup-continue>Continue</button>
+                  <p class="phone-status" data-signup-status aria-live="polite"></p>
                 </div>
               </div>
 
-              <div class="phone-mockup" role="img" aria-label="Mobile Settings SMS Preferences screen showing Marketing SMS toggled off by default with TCPA disclosure">
+              <div class="phone-mockup" aria-label="Interactive Settings SMS Preferences screen showing Marketing SMS toggled off by default with TCPA disclosure">
                 <div class="phone-screen">
                   <div class="phone-statusbar">
                     <span>9:41</span>
@@ -156,10 +218,20 @@
                       <p class="phone-setting-title">Marketing SMS</p>
                       <p class="phone-setting-sub">Product updates &amp; launch news</p>
                     </div>
-                    <span class="phone-toggle" aria-hidden="true">
+                    <button
+                      type="button"
+                      role="switch"
+                      aria-checked="false"
+                      aria-label="Toggle Marketing SMS"
+                      class="phone-toggle"
+                      data-marketing-switch
+                    >
                       <span class="phone-toggle__knob"></span>
-                    </span>
+                    </button>
                   </div>
+                  <p class="phone-status" data-settings-status aria-live="polite">
+                    Marketing SMS off · Verification codes stay active
+                  </p>
                   <p class="phone-fineprint">
                     Consent is not a condition of use. Msg frequency varies, up to 4 msgs/mo. Message and data rates may apply. Reply STOP to opt out, HELP for help. <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms &amp; Conditions</a>
                   </p>

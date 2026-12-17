@@ -486,3 +486,132 @@
 .phone-toggle--on .phone-toggle__knob {
   background-color: #ffffff;
 }
+
+/* Interactive Demo Controls */
+.phone-form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.phone-input-field {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  color: var(--text-primary);
+  outline: none;
+}
+
+.phone-input-field::placeholder {
+  color: var(--text-muted);
+}
+
+.phone-input:focus-within {
+  border-color: var(--accent-pill-border);
+}
+
+.phone-btn {
+  border: 0;
+  cursor: pointer;
+  transition: opacity 120ms ease, transform 120ms ease;
+}
+
+.phone-btn:hover {
+  opacity: 0.92;
+}
+
+.phone-btn:active {
+  transform: scale(0.99);
+}
+
+.phone-btn--ghost {
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+}
+
+.phone-error {
+  font-size: 0.72rem;
+  color: #f87171;
+  min-height: 1em;
+}
+
+.phone-status {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  line-height: 1.45;
+  color: var(--accent-pill);
+  min-height: 1em;
+}
+
+.phone-sms-banner {
+  padding: 0.65rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--accent-pill-border);
+  background-color: var(--accent-pill-bg);
+  display: grid;
+  gap: 0.35rem;
+}
+
+.phone-sms-banner__meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: var(--accent-pill);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.phone-sms-banner__body {
+  font-size: 0.74rem;
+  line-height: 1.45;
+  color: var(--text-primary);
+}
+
+.phone-link-btn {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--accent-pill);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+  justify-self: start;
+}
+
+.phone-check-row--interactive {
+  cursor: pointer;
+  user-select: none;
+}
+
+.phone-check-row--interactive:hover {
+  border-color: var(--border-strong);
+}
+
+.phone-checkbox-input {
+  flex-shrink: 0;
+  margin-top: 0.14rem;
+  width: 1rem;
+  height: 1rem;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.phone-toggle {
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.phone-toggle:focus-visible,
+.phone-btn:focus-visible,
+.phone-link-btn:focus-visible,
+.phone-checkbox-input:focus-visible {
+  outline: 2px solid var(--accent-pill);
+  outline-offset: 2px;
+}
