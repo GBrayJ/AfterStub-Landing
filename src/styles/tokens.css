@@ -1,53 +1,152 @@
+/* Afterstub — Glow Board Design Tokens (specs/design/tokens.json & specs/07_GLOW_BOARD.md) */
+
+@property --deep {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #3a0b35;
+}
+
+@property --mid {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #a81f74;
+}
+
+@property --hi {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #ffd84d;
+}
+
 :root {
   color-scheme: dark;
 
-  /* Surface hierarchy (zero drop shadows; depth via luminance steps + hairlines) */
-  --surface-base: #090a0f;
-  --surface-raised: #12141c;
-  --surface-elevated: #1a1d28;
-  --surface-glass: rgba(9, 10, 15, 0.84);
+  /* House GlowPalette (default: pink / index 0) */
+  --deep: #3a0b35;
+  --mid: #a81f74;
+  --hi: #ffd84d;
+  --on-hi: #14100a;
+  --scene-1: #ff6ac1;
+  --scene-2: #6ce5ff;
 
-  /* Typography colors */
-  --text-primary: #f5f7fa;
-  --text-secondary: #9ba3b4;
-  --text-muted: #767e92;
+  /* Fixed system colors from tokens.json */
+  --ink: #14100a;
+  --white: #ffffff;
+  --hint: #6b6560;
+  --danger: #a30023;
+  --success: #0b6b3a;
+  --warning: #7a4700;
+  --well: rgba(0, 0, 0, 0.278);
+  --scrim: rgba(0, 0, 0, 0.6);
+  --map-ground: #f2efe9;
+  --map-pin: #d4145a;
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.9);
+  --text-muted: rgba(255, 255, 255, 0.82);
+  --status-success: #b8f5cb;
+  --status-warning: #ffe1a3;
+  --status-danger: #ffdce0;
 
-  /* Accent & HCT-clamped foreground/glow tokens */
-  --accent: #7c6cf6;
-  --accent-pill: #a69bff;
-  --accent-pill-bg: rgba(124, 108, 246, 0.16);
-  --accent-pill-border: rgba(166, 155, 255, 0.34);
-  --accent-glow: rgba(124, 108, 246, 0.26);
+  /* Typography */
+  --font-display: 'Dela Gothic One', Impact, 'Arial Black', sans-serif;
+  --font-text: 'Rethink Sans Variable', system-ui, -apple-system, sans-serif;
 
-  /* Secondary event accents (illustrative collection stubs) */
-  --accent-amber: #d99b52;
-  --accent-teal: #4db8a8;
+  /* Shape & Radii */
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-stub: 16px;
+  --r-input: 16px;
+  --r-tile: 20px;
+  --r-hero: 32px;
+  --r-sheet: 32px;
+  --r-pill: 999px;
 
-  /* Borders & rim highlights */
-  --border-subtle: rgba(245, 247, 250, 0.09);
-  --border-strong: rgba(245, 247, 250, 0.16);
-  --rim-highlight: linear-gradient(
-    90deg,
-    transparent 4%,
-    rgba(245, 247, 250, 0.24) 50%,
-    transparent 96%
-  );
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-xxl: 48px;
+  --page-pad: 12px;
+  --tile-gap: 7px;
 
-  /* Fonts */
-  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-
-  /* Radii */
-  --radius-sm: 10px;
-  --radius-md: 14px;
-  --radius-lg: 22px;
-  --radius-pill: 999px;
+  /* Motion timings & spring-inspired curves */
+  --dur-press: 110ms;
+  --dur-fast: 180ms;
+  --dur-medium: 280ms;
+  --dur-slow: 360ms;
+  --dur-glow: 600ms;
+  --ease-snappy: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-pop: cubic-bezier(0.2, 0.9, 0.3, 1.15);
+  --ease-sheet: cubic-bezier(0.22, 1, 0.36, 1);
 
   /* Layout */
-  --container-max: 1120px;
-  --gutter: clamp(1.25rem, 4vw, 2.5rem);
-  --section-space: clamp(4.5rem, 9vw, 7.5rem);
+  --container-max: 1180px;
+  --header-height: 70px;
+}
 
-  /* Focus ring */
-  --focus-ring: #a69bff;
+/* 8 curated GlowPalette scenes (exact values from specs/design/tokens.json) */
+[data-palette='pink'] {
+  --deep: #3a0b35;
+  --mid: #a81f74;
+  --hi: #ffd84d;
+  --scene-1: #ff6ac1;
+  --scene-2: #6ce5ff;
+}
+
+[data-palette='red'] {
+  --deep: #360612;
+  --mid: #a31736;
+  --hi: #ffb38a;
+  --scene-1: #ff3b3b;
+  --scene-2: #ff9b52;
+}
+
+[data-palette='blue'] {
+  --deep: #091845;
+  --mid: #1f4fc4;
+  --hi: #8fe3ff;
+  --scene-1: #3fa9ff;
+  --scene-2: #ff5fae;
+}
+
+[data-palette='dusk'] {
+  --deep: #2b2a63;
+  --mid: #a8401c;
+  --hi: #ffd98a;
+  --scene-1: #ff9e57;
+  --scene-2: #ffb8d9;
+}
+
+[data-palette='gold'] {
+  --deep: #3b1503;
+  --mid: #a63f09;
+  --hi: #ffc44d;
+  --scene-1: #ff7a2e;
+  --scene-2: #fff0b0;
+}
+
+[data-palette='green'] {
+  --deep: #03241a;
+  --mid: #0b7350;
+  --hi: #c9ff5c;
+  --scene-1: #45ff9a;
+  --scene-2: #8affea;
+}
+
+[data-palette='teal'] {
+  --deep: #062c38;
+  --mid: #0d6c80;
+  --hi: #ff9d7a;
+  --scene-1: #3fe0ea;
+  --scene-2: #ffd0b8;
+}
+
+[data-palette='coral'] {
+  --deep: #3d0d1c;
+  --mid: #b32c47;
+  --hi: #a8f0ff;
+  --scene-1: #ff6f7d;
+  --scene-2: #ffd37a;
 }

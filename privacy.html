@@ -1,14 +1,14 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-palette="pink">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Privacy Policy — Afterstub</title>
     <meta
       name="description"
-      content="Privacy Policy for Afterstub — how we collect, use, store, and protect your account information, event stubs, photos, and SMS preferences."
+      content="Privacy Policy for Afterstub — how we collect, use, store, and protect your account data, Google Photos Picker selections, Sign in with Google and Apple, PhotoMatch metadata, waitlist email, and SMS preferences."
     />
-    <meta name="theme-color" content="#7C6CF6" />
+    <meta name="theme-color" content="#3A0B35" />
     <meta name="referrer" content="no-referrer" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
@@ -19,13 +19,22 @@
 
     <header class="site-header">
       <div class="container header-inner">
-        <a href="/" class="wordmark">Afterstub</a>
-        <nav aria-label="Primary">
+        <a href="/" class="wordmark">
+          <svg class="wordmark__mark" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+            <path d="M8 29H112V48.5A11.5 11.5 0 0 0 112 71.5V91H8V71.5A11.5 11.5 0 0 0 8 48.5V29Z" fill="var(--deep)" stroke="var(--hi)" stroke-width="8" stroke-linejoin="miter" />
+            <polygon points="60,41 35,87 85,87" fill="var(--hi)" fill-opacity="0.34" />
+            <polygon points="60,41 47,87 73,87" fill="var(--white)" fill-opacity="0.72" />
+            <circle cx="60" cy="41" r="5" fill="var(--white)" />
+          </svg>
+          <span>Afterstub</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
           <ul class="nav-list">
             <li><a href="/" class="nav-link">Home</a></li>
             <li><a href="/terms" class="nav-link">Terms</a></li>
-            <li><a href="/sms-opt-in" class="nav-link">SMS Opt-In</a></li>
+            <li><a href="/sms-opt-in" class="nav-link">SMS opt-in</a></li>
           </ul>
+          <a href="/#subscribe" class="pill pill--hi">Get updates</a>
         </nav>
       </div>
     </header>
@@ -33,13 +42,13 @@
     <main id="main-content" class="legal-main" tabindex="-1">
       <div class="legal-container">
         <header class="legal-header">
-          <p class="eyebrow">Legal · Afterstub</p>
+          <p class="legal-kicker">Legal · Afterstub</p>
           <h1 class="legal-title">Privacy Policy</h1>
           <p class="legal-lead">
-            This Privacy Policy explains how <strong>Afterstub</strong> collects, uses, and protects your information when you use our mobile applications and website.
+            This Privacy Policy explains how <strong>Afterstub</strong> collects, uses, stores, and protects your information when you use our iOS and Android mobile apps and our website (including our pre-launch email waitlist).
           </p>
           <div class="legal-meta">
-            <span>Effective: December 17, 2026</span>
+            <span>Effective: December 23, 2026</span>
             <span>Contact: support@afterstub.com</span>
           </div>
         </header>
@@ -48,74 +57,211 @@
           <section class="legal-section">
             <h2>1. Information We Collect</h2>
             <p>
-              We collect only the information needed to run Afterstub and keep your event memories organized with the friends you choose:
+              We collect only the information needed to operate Afterstub and organize your live-event memories with the friends you choose:
             </p>
             <ul class="legal-list">
               <li>
-                <strong>Account information:</strong> Your display name, username, profile avatar, and account preferences.
+                <strong>Account &amp; profile information:</strong> Your display name, username, profile avatar, event-type preferences, and account settings (including linked sign-in providers and blocked users).
               </li>
               <li>
-                <strong>Email address and phone number:</strong> Used for account creation, sign-in verification (one-time passcodes), account recovery, and—only if you separately opt in—optional product or event SMS updates.
+                <strong>Sign in with Google &amp; Sign in with Apple:</strong> When you sign in or link an account using Google or Apple, we receive the provider's unique account identifier, basic profile information (such as your name, if shared), and your email address (or an Apple Private Relay email address if you choose to hide your email). We do not request access to your Gmail, Google Drive, contacts, or other unrelated Google or Apple account data.
               </li>
               <li>
-                <strong>Event stubs:</strong> Event titles, dates, venues, seating details, and notes you add to your collection.
+                <strong>Email address &amp; phone number:</strong> Used for account creation, one-time passcode (OTP) sign-in verification, account recovery, important account notices (such as moderation notices), and—only if you separately opt in—optional marketing SMS updates.
               </li>
               <li>
-                <strong>Uploaded photos and media:</strong> Photos you choose to upload to shared event albums, along with capture timestamps and location metadata used only when you enable features like PhotoMatch.
+                <strong>Event stubs, captions, notes &amp; friends-only plans:</strong> Event titles, categories, dates, venues, seating/spot details, stub styling choices, private notes (never shared), short friend-visible captions, “Same” reactions, friend connections, crews, meeting-spot pins/notes/times, ride offers and requests between friends, and show chat messages.
               </li>
               <li>
-                <strong>Device and usage information:</strong> Basic diagnostic logs, app version, device operating system, and network request metadata needed for security, abuse prevention, and reliability.
+                <strong>Ticket receipt email forwarding:</strong> If you choose to forward confirmation emails (such as AXS, Ticketmaster, or DICE receipts) to your dedicated Afterstub intake address, we process the email details needed to create your stub (event, date, venue, and seat/section).
+              </li>
+              <li>
+                <strong>On-device entry tickets:</strong> If you save an entry ticket image to a show plan for quick access at the door, that image stays strictly on your device. It is never uploaded to Afterstub servers and is wiped when you sign out.
+              </li>
+              <li>
+                <strong>Uploaded photos &amp; media:</strong> Still images you explicitly choose to upload to a stub or shared event album, plus your album visibility choice (friends at the event or only you). Resizing, compression, orientation correction, hashing for per-user deduplication, and stripping of embedded EXIF metadata happen before images are stored in our private object storage.
+              </li>
+              <li>
+                <strong>Friends map venue presence:</strong> If you explicitly turn on “Show friends I’m here” for a specific show, we store your venue-level presence and optional “I’m here” arrival timestamp for accepted friends to view. We never track or store your continuous background GPS location for the friends map.
+              </li>
+              <li>
+                <strong>Pre-launch waitlist:</strong> When you submit the waitlist form on our landing page, we collect your email address and optional name, stored in our mailing-list service.
+              </li>
+              <li>
+                <strong>Device, security &amp; app integrity data:</strong> Basic diagnostic logs, app version, device operating system, IP/network request metadata, and platform attestation tokens (Apple App Attest on iOS and Google Play Integrity on Android) used strictly for security, abuse prevention, and qualifying referral rewards.
               </li>
             </ul>
           </section>
 
-          <section class="legal-section">
-            <h2>2. How We Use Your Information</h2>
-            <p>Afterstub uses your information strictly to operate and improve the service:</p>
+          <section id="photomatch" class="legal-section">
+            <h2>2. PhotoMatch &amp; Camera Roll Access</h2>
+            <p>
+              PhotoMatch is optional and only runs when you grant permission and start a scan or import:
+            </p>
             <ul class="legal-list">
               <li>
-                <strong>Authentication and security:</strong> Verifying your identity via email or SMS one-time passcodes and protecting accounts against unauthorized access.
+                <strong>On-device scanning first:</strong> On your phone, PhotoMatch reads basic photo metadata—capture timestamps, time-zone offset, and GPS coordinates (when present)—to group photos taken around the same time and place (within 500 meters and under 4-hour gaps). Raw photos are never uploaded during a scan.
               </li>
               <li>
-                <strong>Shared event albums and stubs:</strong> Displaying your digital stubs, organizing chronological shared albums, and matching photos to events you attended when you initiate PhotoMatch.
+                <strong>Home and work filtering:</strong> PhotoMatch detects frequent daytime locations locally on your device so it avoids suggesting everyday home or work spots as shows.
               </li>
               <li>
-                <strong>Friend connections:</strong> Letting you connect with friends, send or accept event invitations, and share albums with people who attended the same event.
+                <strong>What is sent for matching:</strong> Only summarized cluster time windows and coordinates (not your photo library or unchosen photos) are sent to Afterstub servers to match against live-music venues (using OpenStreetMap venue data) and event schedules (including in-memory lookups against setlist.fm where applicable).
               </li>
               <li>
-                <strong>Optional SMS notifications:</strong> Sending one-time verification codes when you sign in, and sending occasional product or launch updates only if you explicitly opt in to marketing SMS.
+                <strong>You stay in control:</strong> Nothing is added to your stubs or shared with friends unless you confirm it. Original photos on your device are never modified or deleted by Afterstub. Unshared photos stay on your device. Your “last imported” record stays locally on your device and is cleared on sign-out.
+              </li>
+              <li>
+                <strong>Dismissals &amp; hidden categories:</strong> If you dismiss a suggested venue/night or mute a venue, we store that preference on our servers so we do not re-suggest it. We also store your hidden event-type preferences so PhotoMatch skips categories you turn off.
+              </li>
+              <li>
+                <strong>No facial recognition:</strong> PhotoMatch does not perform facial recognition, biometric identification, or AI model training on your photos.
               </li>
             </ul>
           </section>
 
+          <section id="google-api" class="legal-section">
+            <h2>3. Google Photos Picker API &amp; Google User Data</h2>
+            <p>
+              If you choose to import photos from Google Photos, Afterstub uses incremental authorization to request only the <code>https://www.googleapis.com/auth/photospicker.mediaitems.readonly</code> scope when you start the Google Photos import flow—never at sign-up.
+            </p>
+            <ul class="legal-list">
+              <li>
+                <strong>Selected photos only:</strong> Google’s native Picker interface lets you pick the specific still images you want to import. Afterstub cannot browse, scan, or access the rest of your Google Photos library. Videos are ignored.
+              </li>
+              <li>
+                <strong>No location from Google Photos:</strong> Google Photos Picker does not send GPS location data. Afterstub groups your selected items by creation time (within 4-hour gaps) so you can match them to your stubs or enter event details. Nothing about skipped groups is stored.
+              </li>
+              <li>
+                <strong>Temporary download &amp; metadata stripping:</strong> When you confirm a match, Afterstub retrieves only your confirmed, Google-sized image variants before Google’s temporary 60-minute media URL expires, strips embedded metadata (such as EXIF segments/chunks), and stores the images in our private object storage so they remain part of your stub and chosen shared album.
+              </li>
+              <li>
+                <strong>Encrypted OAuth tokens:</strong> If Google issues OAuth tokens for your Picker session, Afterstub stores them encrypted at rest strictly to fulfill the Picker actions you initiate.
+              </li>
+              <li>
+                <strong>Disconnecting &amp; revoking access:</strong> You can disconnect Google Photos anytime in <em>Settings → Connections → Google Photos</em> or revoke Afterstub’s access directly in your Google Account permissions at <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">myaccount.google.com/permissions</a>.
+              </li>
+            </ul>
+            <div class="legal-callout">
+              <strong>Google API Limited Use Disclosure:</strong> Afterstub’s use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements. We do not use Google user data for targeted advertising, sell it to third parties or data brokers, use it to train generalized AI/ML models, or allow humans to read it except with your explicit consent, for security or legal compliance, or to operate core user-facing features you requested.
+            </div>
+          </section>
+
+          <section id="apple-signin" class="legal-section">
+            <h2>4. Sign in with Apple &amp; Account Deletion Revocation</h2>
+            <p>
+              When you sign in with Apple or link your Apple account, Afterstub receives your Apple unique user identifier and, only if you choose to share them, your name and email address (or an Apple Private Relay address). You may link or unlink Apple in Settings, except that you cannot unlink your last usable sign-in method (and an Apple Private Relay address does not count as a standalone email login).
+            </p>
+            <p>
+              When you delete your Afterstub account, we revoke associated Apple refresh tokens via Apple’s token revocation endpoint. If you revoke Afterstub’s consent or delete your Apple ID through Apple’s settings, Apple notifies us: we unlink Apple if you have another sign-in method, or delete your Afterstub account if Apple was your only sign-in method.
+            </p>
+          </section>
+
+          <section id="waitlist" class="legal-section">
+            <h2>5. Pre-Launch Waitlist Emails</h2>
+            <p>
+              When you subscribe on our landing page, your email address and optional name are added to our <em>Pre Launch Signup List</em>. We send a single welcome message when you join, and use the list only for Afterstub launch updates and closely related pre-launch announcements.
+            </p>
+            <p>
+              We do not sell, rent, or share waitlist email addresses with third parties for marketing. You can unsubscribe at any time using the unsubscribe link in any email from us, or request complete removal of your waitlist record by emailing <a href="mailto:support@afterstub.com">support@afterstub.com</a>.
+            </p>
+          </section>
+
           <section class="legal-section">
-            <h2>3. SMS Data &amp; Third-Party Sharing</h2>
+            <h2>6. How We Use Your Information</h2>
+            <p>Afterstub uses your information strictly to run, secure, and improve the service:</p>
+            <ul class="legal-list">
+              <li>
+                <strong>Authentication, account security &amp; abuse prevention:</strong> Signing you in via Google, Apple, phone OTP, or email OTP; protecting accounts; moderating reported content and manually submitted events; and verifying referral eligibility on unique devices.
+              </li>
+              <li>
+                <strong>Stubs, shared albums &amp; PhotoMatch:</strong> Displaying your digital stubs, organizing chronological photos from the night, matching camera roll clusters or Google Photos selections to events, and computing in-app suggestions on your device.
+              </li>
+              <li>
+                <strong>Friends-only social features &amp; plans:</strong> Connecting you with accepted friends and crews, displaying friends’ nights (only to accepted friends), coordinating meeting spots, friend-only rides, and show chat for people holding a live stub, and showing venue-only presence when you turn it on.
+              </li>
+              <li>
+                <strong>Communications:</strong> Sending verification codes, essential service notices (including account, invite, or rejected-event notices), waitlist welcome and launch emails, and—only with your separate opt-in—optional marketing SMS.
+              </li>
+            </ul>
+          </section>
+
+          <section id="sms-data" class="legal-section">
+            <h2>7. SMS Data &amp; Third-Party Sharing</h2>
             <div class="legal-callout">
               We do not sell or share your SMS opt-in data or personal information with third parties for marketing purposes.
             </div>
             <p>
-              Phone numbers and SMS consent records are used exclusively by Afterstub and our infrastructure providers (such as our SMS delivery carrier) solely to transmit the messages you requested. You can review our SMS sign-up and preference flow at <a href="/sms-opt-in">/sms-opt-in</a> and our SMS Terms at <a href="/terms">/terms</a>.
+              Phone numbers and SMS consent records are used exclusively by Afterstub and our infrastructure providers (such as our SMS delivery carrier) solely to transmit the messages you requested. You can review our SMS sign-up and preference flow at <a href="/sms-opt-in">/sms-opt-in</a> and our SMS Terms at <a href="/terms#sms-terms">/terms</a>.
             </p>
           </section>
 
           <section class="legal-section">
-            <h2>4. Data Retention</h2>
+            <h2>8. Service Providers, Infrastructure &amp; Data Sharing</h2>
             <p>
-              We retain your account information, event stubs, and uploaded photos for as long as your Afterstub account remains active, or as needed to provide the service. Verification codes and transient security logs are automatically purged on short operational schedules.
+              Afterstub stores core databases and uploaded media in private infrastructure rather than selling data or running ad networks. We share limited data only in these cases:
+            </p>
+            <ul class="legal-list">
+              <li>
+                <strong>Friends &amp; co-attendees you choose:</strong> Accepted friends see your profile, friend-visible stubs and captions, and cover photos allowed by album rules. Only friends/linked co-attendees with a live stub for a show (excluding anyone blocked) can see that show’s plans, talk thread, meeting spot, and ride activity.
+              </li>
+              <li>
+                <strong>Essential infrastructure &amp; integrations:</strong> Authentication and API providers (Apple and Google when you choose to use them), SMS delivery carriers, email delivery for verification codes and notices, and catalog/map data providers (Ticketmaster Discovery, setlist.fm, MusicBrainz, and OpenStreetMap).
+              </li>
+              <li>
+                <strong>Legal &amp; safety:</strong> If required by law, valid legal process, or to protect the safety, rights, or integrity of Afterstub and its users.
+              </li>
+            </ul>
+          </section>
+
+          <section class="legal-section">
+            <h2>9. Security &amp; Data Retention</h2>
+            <p>
+              We protect data in transit using encryption and encrypt sensitive stored tokens (such as Google OAuth tokens) at rest. Private storage and short-lived signed URLs protect uploaded media, and access to personal data is restricted to what is needed to run the service. No internet service can guarantee absolute security, so please keep your sign-in methods secure.
+            </p>
+            <p>
+              We retain account data, stubs, plans, and uploaded media while your account is active. Verification codes, transient security logs, and temporary import sessions expire on short operational schedules. Waitlist records are kept until you unsubscribe or ask us to delete them.
             </p>
           </section>
 
           <section class="legal-section">
-            <h2>5. Account &amp; Data Deletion</h2>
+            <h2>10. Account &amp; Data Deletion</h2>
             <p>
-              You can delete individual stubs, remove photos from shared albums, or request full deletion of your Afterstub account at any time in the app settings or by emailing <a href="mailto:support@afterstub.com">support@afterstub.com</a>. When you delete your account, your personal profile, phone number, email address, and owned media are permanently removed from our active systems within 30 days, subject only to minimal legal or fraud-prevention obligations.
+              You can delete individual stubs, remove photos you uploaded, hide photos from friends, disconnect Google or Apple, unlink sign-in methods, or delete your entire Afterstub account anytime in the app under <em>Settings</em>, or by emailing <a href="mailto:support@afterstub.com">support@afterstub.com</a>.
+            </p>
+            <p>
+              Deleting your account permanently purges your profile, email address, phone number, linked sign-in records, friend relationships, plans/messages/rides, venue presence rows, PhotoMatch dismissals, and owned media from our active systems within 30 days (subject only to minimal legal, security, or fraud-prevention records), revokes Apple refresh tokens, and wipes local on-device caches including saved entry ticket images.
             </p>
           </section>
 
           <section class="legal-section">
-            <h2>6. Contact Us</h2>
+            <h2>11. Your Privacy Rights</h2>
             <p>
-              If you have questions about this Privacy Policy or your personal data, contact Afterstub at <a href="mailto:support@afterstub.com">support@afterstub.com</a>.
+              Depending on where you live (including under US state laws such as California’s CCPA/CPRA and similar privacy frameworks, or the GDPR/UK GDPR), you may have the right to request access to, correction of, deletion of, or a copy of your personal information, to withdraw consent, and not to be discriminated against for exercising your rights. Afterstub does not “sell” or “share” personal information for cross-context behavioral advertising. To exercise any right, email <a href="mailto:support@afterstub.com">support@afterstub.com</a>.
+            </p>
+          </section>
+
+          <section class="legal-section">
+            <h2>12. Children’s Privacy</h2>
+            <p>
+              Afterstub is not intended for children under 13 (or the minimum age required in your country). We do not knowingly collect personal information from children under 13. If you believe a child has provided us personal information, please contact <a href="mailto:support@afterstub.com">support@afterstub.com</a> so we can remove it promptly.
+            </p>
+          </section>
+
+          <section class="legal-section">
+            <h2>13. International Users &amp; Changes to This Policy</h2>
+            <p>
+              Afterstub is operated from the United States. If you access Afterstub from outside the United States, your information may be transferred to and processed in the United States, where data protection laws may differ from those in your jurisdiction.
+            </p>
+            <p>
+              We may update this Privacy Policy from time to time. If we make material changes, we will update the Effective date at the top of this page and provide notice in the app or by email where appropriate. Continued use of Afterstub after an update means you accept the revised policy.
+            </p>
+          </section>
+
+          <section class="legal-section">
+            <h2>14. Contact Us</h2>
+            <p>
+              Questions about this Privacy Policy, Google Photos Picker data, Apple/Google sign-in, PhotoMatch, waitlist removal, or your privacy rights? Email Afterstub at <a href="mailto:support@afterstub.com">support@afterstub.com</a>.
             </p>
           </section>
         </div>
@@ -124,17 +270,27 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <span class="footer-wordmark">Afterstub</span>
-        <a href="mailto:support@afterstub.com" class="footer-contact-btn">Contact us</a>
-        <div class="footer-meta">
+        <div class="footer-top">
+          <span class="footer-wordmark">
+            <svg class="wordmark__mark" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+              <path d="M8 29H112V48.5A11.5 11.5 0 0 0 112 71.5V91H8V71.5A11.5 11.5 0 0 0 8 48.5V29Z" fill="var(--deep)" stroke="var(--hi)" stroke-width="8" stroke-linejoin="miter" />
+              <polygon points="60,41 35,87 85,87" fill="var(--hi)" fill-opacity="0.34" />
+              <polygon points="60,41 47,87 73,87" fill="var(--white)" fill-opacity="0.72" />
+              <circle cx="60" cy="41" r="5" fill="var(--white)" />
+            </svg>
+            <span>Afterstub</span>
+          </span>
+          <div class="footer-actions">
+            <a href="mailto:support@afterstub.com" class="pill pill--white">Contact us</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
           <nav class="footer-links" aria-label="Legal">
             <a href="/privacy" class="footer-link">Privacy</a>
-            <span class="footer-sep" aria-hidden="true">·</span>
             <a href="/terms" class="footer-link">Terms</a>
-            <span class="footer-sep" aria-hidden="true">·</span>
-            <a href="/sms-opt-in" class="footer-link">SMS Opt-In</a>
+            <a href="/sms-opt-in" class="footer-link">SMS opt-in</a>
           </nav>
-          <span class="footer-note">iPhone &amp; Android · Coming soon</span>
+          <p class="footer-credits">iPhone &amp; Android coming soon.</p>
         </div>
       </div>
     </footer>
