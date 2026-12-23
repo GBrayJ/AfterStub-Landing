@@ -920,24 +920,35 @@ if (/^\/e\/.+/.test(path)) {
     });
   }
 
-  // Interactive Foil Tilt
-  card.addEventListener('pointermove', (e) => {
+  // Interactive Foil Tilt (instant follow while moving, smooth settle on leave)
+  const applyTilt = (clientX, clientY) => {
     if (prefersReducedMotion()) return;
     const rect = card.getBoundingClientRect();
-    const px = (e.clientX - rect.left) / rect.width;
-    const py = (e.clientY - rect.top) / rect.height;
-    const rotY = (px - 0.5) * 18;
-    const rotX = (0.5 - py) * 16;
-    card.style.transform = `rotateX(${rotX}deg) rotateY(${rotY}deg)`;
+    const px = Math.min(1, Math.max(0, (clientX - rect.left) / rect.width));
+    const py = Math.min(1, Math.max(0, (clientY - rect.top) / rect.height));
+    const rotY = (px - 0.5) * 22;
+    const rotX = (0.5 - py) * 18;
+    card.classList.add('is-tilting');
+    card.style.transform = `rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg)`;
     card.style.setProperty('--foil-x', `${Math.round(px * 100)}%`);
     card.style.setProperty('--foil-y', `${Math.round(py * 100)}%`);
-  });
+    card.style.setProperty('--glare-x', `${Math.round(px * 100)}%`);
+    card.style.setProperty('--glare-y', `${Math.round(py * 100)}%`);
+  };
 
-  card.addEventListener('pointerleave', () => {
+  const resetTilt = () => {
+    card.classList.remove('is-tilting');
     card.style.transform = '';
-    card.style.setProperty('--foil-x', '30%');
-    card.style.setProperty('--foil-y', '30%');
-  });
+    card.style.setProperty('--foil-x', '38%');
+    card.style.setProperty('--foil-y', '38%');
+    card.style.setProperty('--glare-x', '36%');
+    card.style.setProperty('--glare-y', '28%');
+  };
+
+  card.addEventListener('pointerenter', (e) => applyTilt(e.clientX, e.clientY));
+  card.addEventListener('pointermove', (e) => applyTilt(e.clientX, e.clientY));
+  card.addEventListener('pointerleave', resetTilt);
+  card.addEventListener('pointercancel', resetTilt);
 
   renderCard();
 })();
