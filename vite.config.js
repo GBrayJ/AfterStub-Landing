@@ -12,6 +12,7 @@ export default defineConfig({
         main: resolve(__dirname, 'index.html'),
         privacy: resolve(__dirname, 'privacy.html'),
         terms: resolve(__dirname, 'terms.html'),
+        childSafety: resolve(__dirname, 'child-safety.html'),
         smsOptIn: resolve(__dirname, 'sms-opt-in.html')
       }
     }
